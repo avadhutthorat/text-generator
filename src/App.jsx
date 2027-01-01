@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-expressions */
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import Output from './Components/Output.js';
+import Output from './Components/Output';
 import './App.css';
 import Select from './Components/Controls/Select';
 import Text from './Components/Controls/Text';
